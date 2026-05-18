@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit-feedback" method="POST">
+  <h3>Feedback Form</h3>
+
+  <!-- Rating Section -->
+  <p>How would you rate your experience?</p>
+  <input type="radio" id="star5" name="rating" value="5">
+  <label for="star5">5 - Excellent</label><br>
+  <input type="radio" id="star4" name="rating" value="4">
+  <label for="star4">4 - Good</label><br>
+  <input type="radio" id="star3" name="rating" value="3">
+  <label for="star3">3 - Average</label><br>
+  <input type="radio" id="star2" name="rating" value="2">
+  <label for="star2">2 - Poor</label><br>
+  <input type="radio" id="star1" name="rating" value="1">
+  <label for="star1">1 - Very Poor</label><br>
+
+  <!-- Textarea Section -->
+  <p>Tell us more about it:</p>
+  <textarea name="comments" rows="5" cols="40" placeholder="Enter your feedback here..."></textarea>
+  
+  <br><br>
+
+  <!-- Submit Button -->
+  <button type="submit">Submit Feedback</button>
+</form>
+
+    
+</body>
+</html>
